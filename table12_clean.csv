@@ -1,0 +1,811 @@
+Region,Area,Income Quintile,Category,Value
+Pakistan,Overall,Total,Income Per Household (Rupees),82179.33966569086
+Pakistan,Overall,Total,Household Expenditure (Rupees),79149.72042068867
+Pakistan,Overall,Total,Household Saving (Rupees),3029.6192450021917
+Pakistan,Overall,Total,Average other receipts by source,825.2968293092193
+Pakistan,Overall,Total,Net Sale of Property,884.1850152163335
+Pakistan,Overall,Total,Net Sale of Other Assets,-2344.708758273679
+Pakistan,Overall,Total,Net Borrowing,2498.3130031842284
+Pakistan,Overall,Total,Gratuity And Provident Fund,56.7018056596015
+Pakistan,Overall,Total,Net Capital Transfers Received & Other Sources,-269.19423647727575
+Pakistan,Urban,Total,Income Per Household (Rupees),96767.22112744539
+Pakistan,Urban,Total,Household Expenditure (Rupees),95532.72261809316
+Pakistan,Urban,Total,Household Saving (Rupees),1234.4985093522264
+Pakistan,Urban,Total,Average other receipts by source,-109.97901758147162
+Pakistan,Urban,Total,Net Sale of Property,-36.06125229902021
+Pakistan,Urban,Total,Net Sale of Other Assets,-2231.616275269184
+Pakistan,Urban,Total,Net Borrowing,2106.3665092847214
+Pakistan,Urban,Total,Gratuity And Provident Fund,59.93556109703758
+Pakistan,Urban,Total,Net Capital Transfers Received & Other Sources,-8.603560395028378
+Pakistan,Rural,Total,Income Per Household (Rupees),72157.28366539204
+Pakistan,Rural,Total,Household Expenditure (Rupees),67894.394148277
+Pakistan,Rural,Total,Household Saving (Rupees),4262.889517115036
+Pakistan,Rural,Total,Average other receipts by source,1467.8429685692774
+Pakistan,Rural,Total,Net Sale of Property,1516.4056465158778
+Pakistan,Rural,Total,Net Sale of Other Assets,-2422.4047006790643
+Pakistan,Rural,Total,Net Borrowing,2767.5851193072153
+Pakistan,Rural,Total,Gratuity And Provident Fund,54.48017545439273
+Pakistan,Rural,Total,Net Capital Transfers Received & Other Sources,-448.2232720291521
+Punjab,Overall,Total,Income Per Household (Rupees),84391.36663824171
+Punjab,Overall,Total,Household Expenditure (Rupees),80704.60532970296
+Punjab,Overall,Total,Household Saving (Rupees),3686.7613085387566
+Punjab,Overall,Total,Average other receipts by source,976.1369439282632
+Punjab,Overall,Total,Net Sale of Property,1199.3052202367269
+Punjab,Overall,Total,Net Sale of Other Assets,-1807.7761087986273
+Punjab,Overall,Total,Net Borrowing,2134.826490423859
+Punjab,Overall,Total,Gratuity And Provident Fund,32.13422130200931
+Punjab,Overall,Total,Net Capital Transfers Received & Other Sources,-582.3528792357056
+Punjab,Urban,Total,Income Per Household (Rupees),94821.9499270657
+Punjab,Urban,Total,Household Expenditure (Rupees),93793.45193687748
+Punjab,Urban,Total,Household Saving (Rupees),1028.497990188218
+Punjab,Urban,Total,Average other receipts by source,874.5461016043035
+Punjab,Urban,Total,Net Sale of Property,-118.490784742208
+Punjab,Urban,Total,Net Sale of Other Assets,-1566.0445988751476
+Punjab,Urban,Total,Net Borrowing,2525.062773654435
+Punjab,Urban,Total,Gratuity And Provident Fund,38.287180054974655
+Punjab,Urban,Total,Net Capital Transfers Received & Other Sources,-4.268468487751576
+Punjab,Rural,Total,Income Per Household (Rupees),76813.17531253063
+Punjab,Rural,Total,Household Expenditure (Rupees),71195.09075362515
+Punjab,Rural,Total,Household Saving (Rupees),5618.084558905481
+Punjab,Rural,Total,Average other receipts by source,1049.9463195645953
+Punjab,Rural,Total,Net Sale of Property,2156.731087751486
+Punjab,Rural,Total,Net Sale of Other Assets,-1983.402685081804
+Punjab,Rural,Total,Net Borrowing,1851.305891942606
+Punjab,Rural,Total,Gratuity And Provident Fund,27.66387699258367
+Punjab,Rural,Total,Net Capital Transfers Received & Other Sources,-1002.3518520402746
+Sindh,Overall,Total,Income Per Household (Rupees),73868.40846540683
+Sindh,Overall,Total,Household Expenditure (Rupees),77882.55948935256
+Sindh,Overall,Total,Household Saving (Rupees),-4014.1510239457275
+Sindh,Overall,Total,Average other receipts by source,-1307.975839002132
+Sindh,Overall,Total,Net Sale of Property,124.425010572937
+Sindh,Overall,Total,Net Sale of Other Assets,-1785.2433133631282
+Sindh,Overall,Total,Net Borrowing,302.71070883737
+Sindh,Overall,Total,Gratuity And Provident Fund,45.72942107692973
+Sindh,Overall,Total,Net Capital Transfers Received & Other Sources,4.402333873765642
+Sindh,Urban,Total,Income Per Household (Rupees),92605.23009225047
+Sindh,Urban,Total,Household Expenditure (Rupees),99147.20042244658
+Sindh,Urban,Total,Household Saving (Rupees),-6541.970330196113
+Sindh,Urban,Total,Average other receipts by source,-1481.3621430947883
+Sindh,Urban,Total,Net Sale of Property,91.84301489872611
+Sindh,Urban,Total,Net Sale of Other Assets,-2154.5778780788532
+Sindh,Urban,Total,Net Borrowing,533.0481786020432
+Sindh,Urban,Total,Gratuity And Provident Fund,48.324541483296706
+Sindh,Urban,Total,Net Capital Transfers Received & Other Sources,0.0
+Sindh,Rural,Total,Income Per Household (Rupees),50519.59689436144
+Sindh,Rural,Total,Household Expenditure (Rupees),51383.716507282465
+Sindh,Rural,Total,Household Saving (Rupees),-864.119612921022
+Sindh,Rural,Total,Average other receipts by source,-1091.9112244221237
+Sindh,Rural,Total,Net Sale of Property,165.0269276300211
+Sindh,Rural,Total,Net Sale of Other Assets,-1324.9985968383967
+Sindh,Rural,Total,Net Borrowing,15.67663836388433
+Sindh,Rural,Total,Gratuity And Provident Fund,42.49552268268271
+Sindh,Rural,Total,Net Capital Transfers Received & Other Sources,9.888283739680174
+Khyber Pakhtunkhwa,Overall,Total,Income Per Household (Rupees),82421.63575012896
+Khyber Pakhtunkhwa,Overall,Total,Household Expenditure (Rupees),77862.91742664181
+Khyber Pakhtunkhwa,Overall,Total,Household Saving (Rupees),4558.718323487148
+Khyber Pakhtunkhwa,Overall,Total,Average other receipts by source,4905.971060684437
+Khyber Pakhtunkhwa,Overall,Total,Net Sale of Property,1210.5236769051578
+Khyber Pakhtunkhwa,Overall,Total,Net Sale of Other Assets,-4314.002613674657
+Khyber Pakhtunkhwa,Overall,Total,Net Borrowing,7482.549843260306
+Khyber Pakhtunkhwa,Overall,Total,Gratuity And Provident Fund,152.92701073086093
+Khyber Pakhtunkhwa,Overall,Total,Net Capital Transfers Received & Other Sources,373.9731434627988
+Khyber Pakhtunkhwa,Urban,Total,Income Per Household (Rupees),111154.6844455412
+Khyber Pakhtunkhwa,Urban,Total,Household Expenditure (Rupees),98410.45555875085
+Khyber Pakhtunkhwa,Urban,Total,Household Saving (Rupees),12744.228886790355
+Khyber Pakhtunkhwa,Urban,Total,Average other receipts by source,865.2028662579796
+Khyber Pakhtunkhwa,Urban,Total,Net Sale of Property,0.0002978985848154836
+Khyber Pakhtunkhwa,Urban,Total,Net Sale of Other Assets,-5431.371694850472
+Khyber Pakhtunkhwa,Urban,Total,Net Borrowing,6077.140176319449
+Khyber Pakhtunkhwa,Urban,Total,Gratuity And Provident Fund,219.4340868904116
+Khyber Pakhtunkhwa,Urban,Total,Net Capital Transfers Received & Other Sources,0.0
+Khyber Pakhtunkhwa,Rural,Total,Income Per Household (Rupees),77279.70003769455
+Khyber Pakhtunkhwa,Rural,Total,Household Expenditure (Rupees),74185.82345572072
+Khyber Pakhtunkhwa,Rural,Total,Household Saving (Rupees),3093.876581973833
+Khyber Pakhtunkhwa,Rural,Total,Average other receipts by source,5629.088558756404
+Khyber Pakhtunkhwa,Rural,Total,Net Sale of Property,1427.1534351754308
+Khyber Pakhtunkhwa,Rural,Total,Net Sale of Other Assets,-4114.043324865035
+Khyber Pakhtunkhwa,Rural,Total,Net Borrowing,7734.055565248242
+Khyber Pakhtunkhwa,Rural,Total,Gratuity And Provident Fund,141.02520686522973
+Khyber Pakhtunkhwa,Rural,Total,Net Capital Transfers Received & Other Sources,440.8976763325439
+Balochistan,Overall,Total,Income Per Household (Rupees),67808.52958975882
+Balochistan,Overall,Total,Household Expenditure (Rupees),72047.49904818552
+Balochistan,Overall,Total,Household Saving (Rupees),-4238.969458426698
+Balochistan,Overall,Total,Average other receipts by source,-1755.5781337438373
+Balochistan,Overall,Total,Net Sale of Property,118.30623197355797
+Balochistan,Overall,Total,Net Sale of Other Assets,-3822.1961209783653
+Balochistan,Overall,Total,Net Borrowing,1871.9873770625545
+Balochistan,Overall,Total,Gratuity And Provident Fund,97.0692984150637
+Balochistan,Overall,Total,Net Capital Transfers Received & Other Sources,-20.744920216647884
+Balochistan,Urban,Total,Income Per Household (Rupees),88949.39020215497
+Balochistan,Urban,Total,Household Expenditure (Rupees),86390.19706165516
+Balochistan,Urban,Total,Household Saving (Rupees),2559.1931404998177
+Balochistan,Urban,Total,Average other receipts by source,-4243.814966934721
+Balochistan,Urban,Total,Net Sale of Property,47.97703589169476
+Balochistan,Urban,Total,Net Sale of Other Assets,-6399.227236230827
+Balochistan,Urban,Total,Net Borrowing,2012.3651706138821
+Balochistan,Urban,Total,Gratuity And Provident Fund,254.99351576284212
+Balochistan,Urban,Total,Net Capital Transfers Received & Other Sources,-159.9234529723159
+Balochistan,Rural,Total,Income Per Household (Rupees),58686.97851407294
+Balochistan,Rural,Total,Household Expenditure (Rupees),65859.1203018496
+Balochistan,Rural,Total,Household Saving (Rupees),-7172.141787776665
+Balochistan,Rural,Total,Average other receipts by source,-681.9898925420507
+Balochistan,Rural,Total,Net Sale of Property,148.6508506688122
+Balochistan,Rural,Total,Net Sale of Other Assets,-2710.2962143291224
+Balochistan,Rural,Total,Net Borrowing,1811.4192082804543
+Balochistan,Rural,Total,Gratuity And Provident Fund,28.93045387905273
+Balochistan,Rural,Total,Net Capital Transfers Received & Other Sources,39.305808958753126
+Pakistan,Overall,1st,Income Per Household (Rupees),41850.80125604796
+Pakistan,Overall,1st,Household Expenditure (Rupees),39998.233588064504
+Pakistan,Overall,1st,Household Saving (Rupees),1852.5676679834578
+Pakistan,Overall,1st,Average other receipts by source,1585.3916243017713
+Pakistan,Overall,1st,Net Sale of Property,498.6053433189005
+Pakistan,Overall,1st,Net Sale of Other Assets,-508.2560272989066
+Pakistan,Overall,1st,Net Borrowing,1487.8608361974846
+Pakistan,Overall,1st,Gratuity And Provident Fund,50.621674849044396
+Pakistan,Overall,1st,Net Capital Transfers Received & Other Sources,56.55979723525025
+Pakistan,Urban,1st,Income Per Household (Rupees),42416.93971962349
+Pakistan,Urban,1st,Household Expenditure (Rupees),40798.351788857515
+Pakistan,Urban,1st,Household Saving (Rupees),1618.587930765978
+Pakistan,Urban,1st,Average other receipts by source,1425.7366413251532
+Pakistan,Urban,1st,Net Sale of Property,88.8639725658419
+Pakistan,Urban,1st,Net Sale of Other Assets,28.331291659930233
+Pakistan,Urban,1st,Net Borrowing,1299.9680010578775
+Pakistan,Urban,1st,Gratuity And Provident Fund,8.573376041503332
+Pakistan,Urban,1st,Net Capital Transfers Received & Other Sources,0.0
+Pakistan,Rural,1st,Income Per Household (Rupees),41713.14579454614
+Pakistan,Rural,1st,Household Expenditure (Rupees),39803.68641052311
+Pakistan,Rural,1st,Household Saving (Rupees),1909.45938402303
+Pakistan,Rural,1st,Average other receipts by source,1624.2114215364757
+Pakistan,Rural,1st,Net Sale of Property,598.2331572132407
+Pakistan,Rural,1st,Net Sale of Other Assets,-638.7261857138159
+Pakistan,Rural,1st,Net Borrowing,1533.5466120247304
+Pakistan,Rural,1st,Gratuity And Provident Fund,60.8456365653633
+Pakistan,Rural,1st,Net Capital Transfers Received & Other Sources,70.31220144695756
+Punjab,Overall,1st,Income Per Household (Rupees),42304.125762048665
+Punjab,Overall,1st,Household Expenditure (Rupees),39374.464747908736
+Punjab,Overall,1st,Household Saving (Rupees),2929.6610141399287
+Punjab,Overall,1st,Average other receipts by source,1058.5515288218594
+Punjab,Overall,1st,Net Sale of Property,814.9919830231091
+Punjab,Overall,1st,Net Sale of Other Assets,-738.5931694608577
+Punjab,Overall,1st,Net Borrowing,982.1527152596068
+Punjab,Overall,1st,Gratuity And Provident Fund,0.0
+Punjab,Overall,1st,Net Capital Transfers Received & Other Sources,0.0
+Punjab,Urban,1st,Income Per Household (Rupees),40890.87816075249
+Punjab,Urban,1st,Household Expenditure (Rupees),38561.45651169336
+Punjab,Urban,1st,Household Saving (Rupees),2329.421649059128
+Punjab,Urban,1st,Average other receipts by source,1438.6064600129857
+Punjab,Urban,1st,Net Sale of Property,177.89831150592352
+Punjab,Urban,1st,Net Sale of Other Assets,120.85435579560115
+Punjab,Urban,1st,Net Borrowing,1139.8537927114614
+Punjab,Urban,1st,Gratuity And Provident Fund,0.0
+Punjab,Urban,1st,Net Capital Transfers Received & Other Sources,0.0
+Punjab,Rural,1st,Income Per Household (Rupees),42679.68719679105
+Punjab,Rural,1st,Household Expenditure (Rupees),39590.51644286315
+Punjab,Rural,1st,Household Saving (Rupees),3089.1707539279014
+Punjab,Rural,1st,Average other receipts by source,957.554382173119
+Punjab,Rural,1st,Net Sale of Property,984.2955170399928
+Punjab,Rural,1st,Net Sale of Other Assets,-966.9858059494136
+Punjab,Rural,1st,Net Borrowing,940.2446710825394
+Punjab,Rural,1st,Gratuity And Provident Fund,0.0
+Punjab,Rural,1st,Net Capital Transfers Received & Other Sources,0.0
+Sindh,Overall,1st,Income Per Household (Rupees),36770.423142498345
+Sindh,Overall,1st,Household Expenditure (Rupees),35461.96947055332
+Sindh,Overall,1st,Household Saving (Rupees),1308.4536719450261
+Sindh,Overall,1st,Average other receipts by source,412.9058014011548
+Sindh,Overall,1st,Net Sale of Property,18.44520406563395
+Sindh,Overall,1st,Net Sale of Other Assets,112.71761979286407
+Sindh,Overall,1st,Net Borrowing,278.3264346847221
+Sindh,Overall,1st,Gratuity And Provident Fund,3.4165428579342363
+Sindh,Overall,1st,Net Capital Transfers Received & Other Sources,0.0
+Sindh,Urban,1st,Income Per Household (Rupees),41615.66997904779
+Sindh,Urban,1st,Household Expenditure (Rupees),40013.38225591561
+Sindh,Urban,1st,Household Saving (Rupees),1602.2877231321763
+Sindh,Urban,1st,Average other receipts by source,882.6384029530062
+Sindh,Urban,1st,Net Sale of Property,0.0
+Sindh,Urban,1st,Net Sale of Other Assets,253.05380443070402
+Sindh,Urban,1st,Net Borrowing,629.5845985223024
+Sindh,Urban,1st,Gratuity And Provident Fund,0.0
+Sindh,Urban,1st,Net Capital Transfers Received & Other Sources,0.0
+Sindh,Rural,1st,Income Per Household (Rupees),35475.97345573191
+Sindh,Rural,1st,Household Expenditure (Rupees),34246.02009725954
+Sindh,Rural,1st,Household Saving (Rupees),1229.9533584723686
+Sindh,Rural,1st,Average other receipts by source,287.41266566325584
+Sindh,Rural,1st,Net Sale of Property,23.37300019874174
+Sindh,Rural,1st,Net Sale of Other Assets,75.2255917549691
+Sindh,Rural,1st,Net Borrowing,184.48477181549433
+Sindh,Rural,1st,Gratuity And Provident Fund,4.329301894051017
+Sindh,Rural,1st,Net Capital Transfers Received & Other Sources,0.0
+Khyber Pakhtunkhwa,Overall,1st,Income Per Household (Rupees),49677.31182340995
+Khyber Pakhtunkhwa,Overall,1st,Household Expenditure (Rupees),48015.44188435689
+Khyber Pakhtunkhwa,Overall,1st,Household Saving (Rupees),1661.86993905306
+Khyber Pakhtunkhwa,Overall,1st,Average other receipts by source,6116.97409807731
+Khyber Pakhtunkhwa,Overall,1st,Net Sale of Property,799.6117466637828
+Khyber Pakhtunkhwa,Overall,1st,Net Sale of Other Assets,-1139.6049100619932
+Khyber Pakhtunkhwa,Overall,1st,Net Borrowing,5861.297726543925
+Khyber Pakhtunkhwa,Overall,1st,Gratuity And Provident Fund,302.31070477419667
+Khyber Pakhtunkhwa,Overall,1st,Net Capital Transfers Received & Other Sources,293.3588301573969
+Khyber Pakhtunkhwa,Urban,1st,Income Per Household (Rupees),47699.33736990158
+Khyber Pakhtunkhwa,Urban,1st,Household Expenditure (Rupees),49938.62382343777
+Khyber Pakhtunkhwa,Urban,1st,Household Saving (Rupees),-2239.2864535361878
+Khyber Pakhtunkhwa,Urban,1st,Average other receipts by source,4443.178790818357
+Khyber Pakhtunkhwa,Urban,1st,Net Sale of Property,0.0
+Khyber Pakhtunkhwa,Urban,1st,Net Sale of Other Assets,-676.5651139866626
+Khyber Pakhtunkhwa,Urban,1st,Net Borrowing,4994.668210919909
+Khyber Pakhtunkhwa,Urban,1st,Gratuity And Provident Fund,125.07569388510989
+Khyber Pakhtunkhwa,Urban,1st,Net Capital Transfers Received & Other Sources,0.0
+Khyber Pakhtunkhwa,Rural,1st,Income Per Household (Rupees),49883.731662561615
+Khyber Pakhtunkhwa,Rural,1st,Household Expenditure (Rupees),47814.74014838624
+Khyber Pakhtunkhwa,Rural,1st,Household Saving (Rupees),2068.9915141753736
+Khyber Pakhtunkhwa,Rural,1st,Average other receipts by source,6291.650043706676
+Khyber Pakhtunkhwa,Rural,1st,Net Sale of Property,883.0585919136855
+Khyber Pakhtunkhwa,Rural,1st,Net Sale of Other Assets,-1187.9273745190978
+Khyber Pakhtunkhwa,Rural,1st,Net Borrowing,5951.73849280455
+Khyber Pakhtunkhwa,Rural,1st,Gratuity And Provident Fund,320.80680940026474
+Khyber Pakhtunkhwa,Rural,1st,Net Capital Transfers Received & Other Sources,323.973524107272
+Balochistan,Overall,1st,Income Per Household (Rupees),44167.98111232296
+Balochistan,Overall,1st,Household Expenditure (Rupees),48452.81044335143
+Balochistan,Overall,1st,Household Saving (Rupees),-4284.829331028472
+Balochistan,Overall,1st,Average other receipts by source,1222.0047444694596
+Balochistan,Overall,1st,Net Sale of Property,-0.25723665310149213
+Balochistan,Overall,1st,Net Sale of Other Assets,-524.1816618241534
+Balochistan,Overall,1st,Net Borrowing,1446.5385940588342
+Balochistan,Overall,1st,Gratuity And Provident Fund,92.23413268598004
+Balochistan,Overall,1st,Net Capital Transfers Received & Other Sources,207.67091620190035
+Balochistan,Urban,1st,Income Per Household (Rupees),48166.03626420823
+Balochistan,Urban,1st,Household Expenditure (Rupees),49652.259610884066
+Balochistan,Urban,1st,Household Saving (Rupees),-1486.2233466758335
+Balochistan,Urban,1st,Average other receipts by source,866.2694394103333
+Balochistan,Urban,1st,Net Sale of Property,0.0
+Balochistan,Urban,1st,Net Sale of Other Assets,-835.3285366281357
+Balochistan,Urban,1st,Net Borrowing,1701.5979760384691
+Balochistan,Urban,1st,Gratuity And Provident Fund,0.0
+Balochistan,Urban,1st,Net Capital Transfers Received & Other Sources,0.0
+Balochistan,Rural,1st,Income Per Household (Rupees),42945.99774831551
+Balochistan,Rural,1st,Household Expenditure (Rupees),48086.20546342591
+Balochistan,Rural,1st,Household Saving (Rupees),-5140.207715110402
+Balochistan,Rural,1st,Average other receipts by source,1330.7332657774887
+Balochistan,Rural,1st,Net Sale of Property,-0.33585960820375127
+Balochistan,Rural,1st,Net Sale of Other Assets,-429.08134671365474
+Balochistan,Rural,1st,Net Borrowing,1368.5811097889568
+Balochistan,Rural,1st,Gratuity And Provident Fund,120.42498335065757
+Balochistan,Rural,1st,Net Capital Transfers Received & Other Sources,271.1443789597328
+Pakistan,Overall,2nd,Income Per Household (Rupees),55138.28945058663
+Pakistan,Overall,2nd,Household Expenditure (Rupees),53282.68010853278
+Pakistan,Overall,2nd,Household Saving (Rupees),1855.6093420538455
+Pakistan,Overall,2nd,Average other receipts by source,1673.835394177352
+Pakistan,Overall,2nd,Net Sale of Property,421.0519969393376
+Pakistan,Overall,2nd,Net Sale of Other Assets,-738.6960514060909
+Pakistan,Overall,2nd,Net Borrowing,2101.0183885783863
+Pakistan,Overall,2nd,Gratuity And Provident Fund,38.862883159078656
+Pakistan,Overall,2nd,Net Capital Transfers Received & Other Sources,-148.40182309335995
+Pakistan,Urban,2nd,Income Per Household (Rupees),55904.95551059633
+Pakistan,Urban,2nd,Household Expenditure (Rupees),54459.39781477701
+Pakistan,Urban,2nd,Household Saving (Rupees),1445.5576958193196
+Pakistan,Urban,2nd,Average other receipts by source,1583.7758914131664
+Pakistan,Urban,2nd,Net Sale of Property,0.0
+Pakistan,Urban,2nd,Net Sale of Other Assets,-130.3961053583206
+Pakistan,Urban,2nd,Net Borrowing,1665.7211370171772
+Pakistan,Urban,2nd,Gratuity And Provident Fund,48.450859754308404
+Pakistan,Urban,2nd,Net Capital Transfers Received & Other Sources,0.0
+Pakistan,Rural,2nd,Income Per Household (Rupees),54805.88285154795
+Pakistan,Rural,2nd,Household Expenditure (Rupees),52772.4857081748
+Pakistan,Rural,2nd,Household Saving (Rupees),2033.3971433731494
+Pakistan,Rural,2nd,Average other receipts by source,1712.8828681514003
+Pakistan,Rural,2nd,Net Sale of Property,603.6092661622573
+Pakistan,Rural,2nd,Net Sale of Other Assets,-1002.4391943579358
+Pakistan,Rural,2nd,Net Borrowing,2289.7520322207693
+Pakistan,Rural,2nd,Gratuity And Provident Fund,34.705784184791135
+Pakistan,Rural,2nd,Net Capital Transfers Received & Other Sources,-212.74502005848407
+Punjab,Overall,2nd,Income Per Household (Rupees),53265.381803809556
+Punjab,Overall,2nd,Household Expenditure (Rupees),50638.521453044144
+Punjab,Overall,2nd,Household Saving (Rupees),2626.8603507654116
+Punjab,Overall,2nd,Average other receipts by source,851.7009907567442
+Punjab,Overall,2nd,Net Sale of Property,373.9738350456666
+Punjab,Overall,2nd,Net Sale of Other Assets,-590.1495799511404
+Punjab,Overall,2nd,Net Borrowing,1335.6855940749454
+Punjab,Overall,2nd,Gratuity And Provident Fund,6.615222037784208
+Punjab,Overall,2nd,Net Capital Transfers Received & Other Sources,-274.4240804505119
+Punjab,Urban,2nd,Income Per Household (Rupees),53268.84872886141
+Punjab,Urban,2nd,Household Expenditure (Rupees),52310.197450069136
+Punjab,Urban,2nd,Household Saving (Rupees),958.6512787922766
+Punjab,Urban,2nd,Average other receipts by source,1252.654068787781
+Punjab,Urban,2nd,Net Sale of Property,0.0
+Punjab,Urban,2nd,Net Sale of Other Assets,-214.86935187736378
+Punjab,Urban,2nd,Net Borrowing,1467.523420665145
+Punjab,Urban,2nd,Gratuity And Provident Fund,0.0
+Punjab,Urban,2nd,Net Capital Transfers Received & Other Sources,0.0
+Punjab,Rural,2nd,Income Per Household (Rupees),53263.63943164929
+Punjab,Rural,2nd,Household Expenditure (Rupees),49798.38742220744
+Punjab,Rural,2nd,Household Saving (Rupees),3465.2520094418505
+Punjab,Rural,2nd,Average other receipts by source,650.1940443017031
+Punjab,Rural,2nd,Net Sale of Property,561.9218261776925
+Punjab,Rural,2nd,Net Sale of Other Assets,-778.754124890554
+Punjab,Rural,2nd,Net Borrowing,1269.4278713660512
+Punjab,Rural,2nd,Gratuity And Provident Fund,9.939833484844469
+Punjab,Rural,2nd,Net Capital Transfers Received & Other Sources,-412.34136183633126
+Sindh,Overall,2nd,Income Per Household (Rupees),52755.10061486321
+Sindh,Overall,2nd,Household Expenditure (Rupees),50263.91858120292
+Sindh,Overall,2nd,Household Saving (Rupees),2491.1820336602905
+Sindh,Overall,2nd,Average other receipts by source,262.98832984980436
+Sindh,Overall,2nd,Net Sale of Property,23.00657250284691
+Sindh,Overall,2nd,Net Sale of Other Assets,-198.81946602733882
+Sindh,Overall,2nd,Net Borrowing,433.06585279811924
+Sindh,Overall,2nd,Gratuity And Provident Fund,5.735370576176883
+Sindh,Overall,2nd,Net Capital Transfers Received & Other Sources,0.0
+Sindh,Urban,2nd,Income Per Household (Rupees),56603.903466141215
+Sindh,Urban,2nd,Household Expenditure (Rupees),55355.11655340124
+Sindh,Urban,2nd,Household Saving (Rupees),1248.7869127399754
+Sindh,Urban,2nd,Average other receipts by source,1507.5597817338023
+Sindh,Urban,2nd,Net Sale of Property,0.0
+Sindh,Urban,2nd,Net Sale of Other Assets,559.3392037861398
+Sindh,Urban,2nd,Net Borrowing,934.5506902457728
+Sindh,Urban,2nd,Gratuity And Provident Fund,13.669887701889266
+Sindh,Urban,2nd,Net Capital Transfers Received & Other Sources,0.0
+Sindh,Rural,2nd,Income Per Household (Rupees),49973.03961770422
+Sindh,Rural,2nd,Household Expenditure (Rupees),46583.80716615274
+Sindh,Rural,2nd,Household Saving (Rupees),3389.2324515514774
+Sindh,Rural,2nd,Average other receipts by source,-636.6352227862657
+Sindh,Rural,2nd,Net Sale of Property,39.63659760719817
+Sindh,Rural,2nd,Net Sale of Other Assets,-746.8453708212742
+Sindh,Rural,2nd,Net Borrowing,70.57355042780993
+Sindh,Rural,2nd,Gratuity And Provident Fund,0.0
+Sindh,Rural,2nd,Net Capital Transfers Received & Other Sources,0.0
+Khyber Pakhtunkhwa,Overall,2nd,Income Per Household (Rupees),61995.09479396405
+Khyber Pakhtunkhwa,Overall,2nd,Household Expenditure (Rupees),61778.8738102806
+Khyber Pakhtunkhwa,Overall,2nd,Household Saving (Rupees),216.2209836834445
+Khyber Pakhtunkhwa,Overall,2nd,Average other receipts by source,6737.389057546603
+Khyber Pakhtunkhwa,Overall,2nd,Net Sale of Property,1164.7180635032066
+Khyber Pakhtunkhwa,Overall,2nd,Net Sale of Other Assets,-1283.0543813767615
+Khyber Pakhtunkhwa,Overall,2nd,Net Borrowing,6687.489911787498
+Khyber Pakhtunkhwa,Overall,2nd,Gratuity And Provident Fund,187.01269515848287
+Khyber Pakhtunkhwa,Overall,2nd,Net Capital Transfers Received & Other Sources,-18.777231525824046
+Khyber Pakhtunkhwa,Urban,2nd,Income Per Household (Rupees),61643.195152045
+Khyber Pakhtunkhwa,Urban,2nd,Household Expenditure (Rupees),61307.36114838832
+Khyber Pakhtunkhwa,Urban,2nd,Household Saving (Rupees),335.8340036566806
+Khyber Pakhtunkhwa,Urban,2nd,Average other receipts by source,6567.12605039466
+Khyber Pakhtunkhwa,Urban,2nd,Net Sale of Property,0.0
+Khyber Pakhtunkhwa,Urban,2nd,Net Sale of Other Assets,-906.183546876083
+Khyber Pakhtunkhwa,Urban,2nd,Net Borrowing,6734.826826237183
+Khyber Pakhtunkhwa,Urban,2nd,Gratuity And Provident Fund,738.4827710335577
+Khyber Pakhtunkhwa,Urban,2nd,Net Capital Transfers Received & Other Sources,0.0
+Khyber Pakhtunkhwa,Rural,2nd,Income Per Household (Rupees),62033.6010021669
+Khyber Pakhtunkhwa,Rural,2nd,Household Expenditure (Rupees),61830.46853379365
+Khyber Pakhtunkhwa,Rural,2nd,Household Saving (Rupees),203.1324683732455
+Khyber Pakhtunkhwa,Rural,2nd,Average other receipts by source,6756.019888674852
+Khyber Pakhtunkhwa,Rural,2nd,Net Sale of Property,1292.1659802067584
+Khyber Pakhtunkhwa,Rural,2nd,Net Sale of Other Assets,-1324.2930332260917
+Khyber Pakhtunkhwa,Rural,2nd,Net Borrowing,6682.310125091577
+Khyber Pakhtunkhwa,Rural,2nd,Gratuity And Provident Fund,126.66872480463125
+Khyber Pakhtunkhwa,Rural,2nd,Net Capital Transfers Received & Other Sources,-20.831908202022042
+Balochistan,Overall,2nd,Income Per Household (Rupees),53993.92294605203
+Balochistan,Overall,2nd,Household Expenditure (Rupees),60331.86862054386
+Balochistan,Overall,2nd,Household Saving (Rupees),-6337.945674491828
+Balochistan,Overall,2nd,Average other receipts by source,-657.4212542541217
+Balochistan,Overall,2nd,Net Sale of Property,176.2124742736167
+Balochistan,Overall,2nd,Net Sale of Other Assets,-2040.3989370019622
+Balochistan,Overall,2nd,Net Borrowing,1280.93659947775
+Balochistan,Overall,2nd,Gratuity And Provident Fund,0.0
+Balochistan,Overall,2nd,Net Capital Transfers Received & Other Sources,-74.17139100352661
+Balochistan,Urban,2nd,Income Per Household (Rupees),63300.53798750647
+Balochistan,Urban,2nd,Household Expenditure (Rupees),64684.38678846746
+Balochistan,Urban,2nd,Household Saving (Rupees),-1383.8488009609937
+Balochistan,Urban,2nd,Average other receipts by source,-162.22957646557714
+Balochistan,Urban,2nd,Net Sale of Property,0.0
+Balochistan,Urban,2nd,Net Sale of Other Assets,-2483.625600627037
+Balochistan,Urban,2nd,Net Borrowing,2321.396024161459
+Balochistan,Urban,2nd,Gratuity And Provident Fund,0.0
+Balochistan,Urban,2nd,Net Capital Transfers Received & Other Sources,0.0
+Balochistan,Rural,2nd,Income Per Household (Rupees),51546.12269320911
+Balochistan,Rural,2nd,Household Expenditure (Rupees),59187.08128116315
+Balochistan,Rural,2nd,Household Saving (Rupees),-7640.958587954039
+Balochistan,Rural,2nd,Average other receipts by source,-787.6652053251947
+Balochistan,Rural,2nd,Net Sale of Property,222.55939387432497
+Balochistan,Rural,2nd,Net Sale of Other Assets,-1923.8226808169177
+Balochistan,Rural,2nd,Net Borrowing,1007.2778275752695
+Balochistan,Rural,2nd,Gratuity And Provident Fund,0.0
+Balochistan,Rural,2nd,Net Capital Transfers Received & Other Sources,-93.67974595787186
+Pakistan,Overall,3rd,Income Per Household (Rupees),65741.39845469747
+Pakistan,Overall,3rd,Household Expenditure (Rupees),62880.20526134921
+Pakistan,Overall,3rd,Household Saving (Rupees),2861.1931933482556
+Pakistan,Overall,3rd,Average other receipts by source,3263.0215243518255
+Pakistan,Overall,3rd,Net Sale of Property,924.9318493512015
+Pakistan,Overall,3rd,Net Sale of Other Assets,-424.15987161889615
+Pakistan,Overall,3rd,Net Borrowing,2478.948621215186
+Pakistan,Overall,3rd,Gratuity And Provident Fund,66.9205691893801
+Pakistan,Overall,3rd,Net Capital Transfers Received & Other Sources,216.38035621495493
+Pakistan,Urban,3rd,Income Per Household (Rupees),64838.77699617113
+Pakistan,Urban,3rd,Household Expenditure (Rupees),63728.922668927466
+Pakistan,Urban,3rd,Household Saving (Rupees),1109.8543272436655
+Pakistan,Urban,3rd,Average other receipts by source,2485.777191070707
+Pakistan,Urban,3rd,Net Sale of Property,806.4858719333287
+Pakistan,Urban,3rd,Net Sale of Other Assets,91.58086897860787
+Pakistan,Urban,3rd,Net Borrowing,1533.4039525378828
+Pakistan,Urban,3rd,Gratuity And Provident Fund,57.64715968506742
+Pakistan,Urban,3rd,Net Capital Transfers Received & Other Sources,-3.3406620641800404
+Pakistan,Rural,3rd,Income Per Household (Rupees),66284.32299586158
+Pakistan,Rural,3rd,Household Expenditure (Rupees),62369.703871499114
+Pakistan,Rural,3rd,Household Saving (Rupees),3914.6191243624708
+Pakistan,Rural,3rd,Average other receipts by source,3730.532039454811
+Pakistan,Rural,3rd,Net Sale of Property,996.1768073951497
+Pakistan,Rural,3rd,Net Sale of Other Assets,-734.3766322589585
+Pakistan,Rural,3rd,Net Borrowing,3047.69136552067
+Pakistan,Rural,3rd,Gratuity And Provident Fund,72.49850172421183
+Pakistan,Rural,3rd,Net Capital Transfers Received & Other Sources,348.5419970737365
+Punjab,Overall,3rd,Income Per Household (Rupees),67159.70859110774
+Punjab,Overall,3rd,Household Expenditure (Rupees),61665.919406056266
+Punjab,Overall,3rd,Household Saving (Rupees),5493.789185051479
+Punjab,Overall,3rd,Average other receipts by source,2800.563342560198
+Punjab,Overall,3rd,Net Sale of Property,1262.127229800174
+Punjab,Overall,3rd,Net Sale of Other Assets,-70.10012042969332
+Punjab,Overall,3rd,Net Borrowing,1623.355117697022
+Punjab,Overall,3rd,Gratuity And Provident Fund,10.117973557244113
+Punjab,Overall,3rd,Net Capital Transfers Received & Other Sources,-24.93685806454766
+Punjab,Urban,3rd,Income Per Household (Rupees),65437.123087593616
+Punjab,Urban,3rd,Household Expenditure (Rupees),62735.806705362964
+Punjab,Urban,3rd,Household Saving (Rupees),2701.3163822306524
+Punjab,Urban,3rd,Average other receipts by source,2734.4404412259946
+Punjab,Urban,3rd,Net Sale of Property,1079.7174606312662
+Punjab,Urban,3rd,Net Sale of Other Assets,209.5833925786028
+Punjab,Urban,3rd,Net Borrowing,1428.67346853965
+Punjab,Urban,3rd,Gratuity And Provident Fund,22.124781262865792
+Punjab,Urban,3rd,Net Capital Transfers Received & Other Sources,-5.658661786389403
+Punjab,Rural,3rd,Income Per Household (Rupees),68286.23528472694
+Punjab,Rural,3rd,Household Expenditure (Rupees),60966.24058060982
+Punjab,Rural,3rd,Household Saving (Rupees),7319.994704117118
+Punjab,Rural,3rd,Average other receipts by source,2843.8060223926714
+Punjab,Rural,3rd,Net Sale of Property,1381.4185356461016
+Punjab,Rural,3rd,Net Sale of Other Assets,-253.00595733931678
+Punjab,Rural,3rd,Net Borrowing,1750.67191798702
+Punjab,Rural,3rd,Gratuity And Provident Fund,2.265829580690029
+Punjab,Rural,3rd,Net Capital Transfers Received & Other Sources,-37.54430348182548
+Sindh,Overall,3rd,Income Per Household (Rupees),57857.9033595825
+Sindh,Overall,3rd,Household Expenditure (Rupees),58855.838509672976
+Sindh,Overall,3rd,Household Saving (Rupees),-997.935150090474
+Sindh,Overall,3rd,Average other receipts by source,612.1651977518195
+Sindh,Overall,3rd,Net Sale of Property,305.5873889024079
+Sindh,Overall,3rd,Net Sale of Other Assets,-65.5212396066565
+Sindh,Overall,3rd,Net Borrowing,251.7232226856275
+Sindh,Overall,3rd,Gratuity And Provident Fund,120.37582577044341
+Sindh,Overall,3rd,Net Capital Transfers Received & Other Sources,0.0
+Sindh,Urban,3rd,Income Per Household (Rupees),60701.985806349854
+Sindh,Urban,3rd,Household Expenditure (Rupees),62585.01222576951
+Sindh,Urban,3rd,Household Saving (Rupees),-1883.026419419657
+Sindh,Urban,3rd,Average other receipts by source,1535.1499938571578
+Sindh,Urban,3rd,Net Sale of Property,565.4437170264921
+Sindh,Urban,3rd,Net Sale of Other Assets,449.892268617341
+Sindh,Urban,3rd,Net Borrowing,384.37517693191865
+Sindh,Urban,3rd,Gratuity And Provident Fund,135.43883128140672
+Sindh,Urban,3rd,Net Capital Transfers Received & Other Sources,0.0
+Sindh,Rural,3rd,Income Per Household (Rupees),54513.30238332176
+Sindh,Rural,3rd,Household Expenditure (Rupees),54470.3826429928
+Sindh,Rural,3rd,Household Saving (Rupees),42.91974032895814
+Sindh,Rural,3rd,Average other receipts by source,-473.25194746300014
+Sindh,Rural,3rd,Net Sale of Property,0.0
+Sindh,Rural,3rd,Net Sale of Other Assets,-671.6402797709925
+Sindh,Rural,3rd,Net Borrowing,95.72638926785675
+Sindh,Rural,3rd,Gratuity And Provident Fund,102.66194304013547
+Sindh,Rural,3rd,Net Capital Transfers Received & Other Sources,0.0
+Khyber Pakhtunkhwa,Overall,3rd,Income Per Household (Rupees),70777.05074321498
+Khyber Pakhtunkhwa,Overall,3rd,Household Expenditure (Rupees),70404.66257700649
+Khyber Pakhtunkhwa,Overall,3rd,Household Saving (Rupees),372.38816620848957
+Khyber Pakhtunkhwa,Overall,3rd,Average other receipts by source,8723.09623593968
+Khyber Pakhtunkhwa,Overall,3rd,Net Sale of Property,891.8846630746514
+Khyber Pakhtunkhwa,Overall,3rd,Net Sale of Other Assets,-1577.6108012208267
+Khyber Pakhtunkhwa,Overall,3rd,Net Borrowing,7862.971648925238
+Khyber Pakhtunkhwa,Overall,3rd,Gratuity And Provident Fund,210.0946635207904
+Khyber Pakhtunkhwa,Overall,3rd,Net Capital Transfers Received & Other Sources,1335.756061639836
+Khyber Pakhtunkhwa,Urban,3rd,Income Per Household (Rupees),73326.88427675789
+Khyber Pakhtunkhwa,Urban,3rd,Household Expenditure (Rupees),72196.77621610677
+Khyber Pakhtunkhwa,Urban,3rd,Household Saving (Rupees),1130.108060651124
+Khyber Pakhtunkhwa,Urban,3rd,Average other receipts by source,6770.842344083296
+Khyber Pakhtunkhwa,Urban,3rd,Net Sale of Property,0.0015622520840198673
+Khyber Pakhtunkhwa,Urban,3rd,Net Sale of Other Assets,-861.2732201436756
+Khyber Pakhtunkhwa,Urban,3rd,Net Borrowing,7562.4025710903
+Khyber Pakhtunkhwa,Urban,3rd,Gratuity And Provident Fund,69.71143088458444
+Khyber Pakhtunkhwa,Urban,3rd,Net Capital Transfers Received & Other Sources,0.0
+Khyber Pakhtunkhwa,Rural,3rd,Income Per Household (Rupees),70403.44576250964
+Khyber Pakhtunkhwa,Rural,3rd,Household Expenditure (Rupees),70142.07971708644
+Khyber Pakhtunkhwa,Rural,3rd,Household Saving (Rupees),261.3660454232013
+Khyber Pakhtunkhwa,Rural,3rd,Average other receipts by source,9009.143057429128
+Khyber Pakhtunkhwa,Rural,3rd,Net Sale of Property,1022.564554247981
+Khyber Pakhtunkhwa,Rural,3rd,Net Sale of Other Assets,-1682.569530736148
+Khyber Pakhtunkhwa,Rural,3rd,Net Borrowing,7907.011427619609
+Khyber Pakhtunkhwa,Rural,3rd,Gratuity And Provident Fund,230.66380038025062
+Khyber Pakhtunkhwa,Rural,3rd,Net Capital Transfers Received & Other Sources,1531.4728059174427
+Balochistan,Overall,3rd,Income Per Household (Rupees),58682.08277271718
+Balochistan,Overall,3rd,Household Expenditure (Rupees),66601.72180317345
+Balochistan,Overall,3rd,Household Saving (Rupees),-7919.639030456274
+Balochistan,Overall,3rd,Average other receipts by source,900.8003026079303
+Balochistan,Overall,3rd,Net Sale of Property,-2.773824567852178
+Balochistan,Overall,3rd,Net Sale of Other Assets,-1427.3318109522495
+Balochistan,Overall,3rd,Net Borrowing,2331.044629356424
+Balochistan,Overall,3rd,Gratuity And Provident Fund,0.0
+Balochistan,Overall,3rd,Net Capital Transfers Received & Other Sources,-0.1386912283926089
+Balochistan,Urban,3rd,Income Per Household (Rupees),64854.89934439696
+Balochistan,Urban,3rd,Household Expenditure (Rupees),72030.37707168887
+Balochistan,Urban,3rd,Household Saving (Rupees),-7175.477727291909
+Balochistan,Urban,3rd,Average other receipts by source,258.25007750101275
+Balochistan,Urban,3rd,Net Sale of Property,0.0
+Balochistan,Urban,3rd,Net Sale of Other Assets,-1706.5554928583074
+Balochistan,Urban,3rd,Net Borrowing,1964.8055703593197
+Balochistan,Urban,3rd,Gratuity And Provident Fund,0.0
+Balochistan,Urban,3rd,Net Capital Transfers Received & Other Sources,0.0
+Balochistan,Rural,3rd,Income Per Household (Rupees),55627.98966064986
+Balochistan,Rural,3rd,Household Expenditure (Rupees),63915.813600518195
+Balochistan,Rural,3rd,Household Saving (Rupees),-8287.823939868336
+Balochistan,Rural,3rd,Average other receipts by source,1218.7116148700886
+Balochistan,Rural,3rd,Net Sale of Property,-4.1462156649125985
+Balochistan,Rural,3rd,Net Sale of Other Assets,-1289.1817276421762
+Balochistan,Rural,3rd,Net Borrowing,2512.246868960421
+Balochistan,Rural,3rd,Gratuity And Provident Fund,0.0
+Balochistan,Rural,3rd,Net Capital Transfers Received & Other Sources,-0.20731078324562988
+Pakistan,Overall,4th,Income Per Household (Rupees),80386.6777020031
+Pakistan,Overall,4th,Household Expenditure (Rupees),77301.68762025799
+Pakistan,Overall,4th,Household Saving (Rupees),3084.9900817451125
+Pakistan,Overall,4th,Average other receipts by source,1429.9501926566393
+Pakistan,Overall,4th,Net Sale of Property,1195.5448903784934
+Pakistan,Overall,4th,Net Sale of Other Assets,-1392.7537732863939
+Pakistan,Overall,4th,Net Borrowing,2584.867579195627
+Pakistan,Overall,4th,Gratuity And Provident Fund,34.70158788851544
+Pakistan,Overall,4th,Net Capital Transfers Received & Other Sources,-992.410091519606
+Pakistan,Urban,4th,Income Per Household (Rupees),81395.40738201886
+Pakistan,Urban,4th,Household Expenditure (Rupees),78887.24199242958
+Pakistan,Urban,4th,Household Saving (Rupees),2508.1653895892814
+Pakistan,Urban,4th,Average other receipts by source,1046.9628205752438
+Pakistan,Urban,4th,Net Sale of Property,244.67306819168553
+Pakistan,Urban,4th,Net Sale of Other Assets,-1021.0901552870711
+Pakistan,Urban,4th,Net Borrowing,1818.763405126149
+Pakistan,Urban,4th,Gratuity And Provident Fund,30.469921176539994
+Pakistan,Urban,4th,Net Capital Transfers Received & Other Sources,-25.85341863206011
+Pakistan,Rural,4th,Income Per Household (Rupees),79562.73980053094
+Pakistan,Rural,4th,Household Expenditure (Rupees),76006.59502215577
+Pakistan,Rural,4th,Household Saving (Rupees),3556.1447783751646
+Pakistan,Rural,4th,Average other receipts by source,1742.777125277517
+Pakistan,Rural,4th,Net Sale of Property,1972.2240634638263
+Pakistan,Rural,4th,Net Sale of Other Assets,-1696.331379392937
+Pakistan,Rural,4th,Net Borrowing,3210.6271637473374
+Pakistan,Rural,4th,Gratuity And Provident Fund,38.158044716810075
+Pakistan,Rural,4th,Net Capital Transfers Received & Other Sources,-1781.9007672575194
+Punjab,Overall,4th,Income Per Household (Rupees),82054.4846292837
+Punjab,Overall,4th,Household Expenditure (Rupees),77167.47616001105
+Punjab,Overall,4th,Household Saving (Rupees),4887.008469272652
+Punjab,Overall,4th,Average other receipts by source,1202.4707302276752
+Punjab,Overall,4th,Net Sale of Property,1217.9710766348137
+Punjab,Overall,4th,Net Sale of Other Assets,-501.2469318537277
+Punjab,Overall,4th,Net Borrowing,2184.992408161035
+Punjab,Overall,4th,Gratuity And Provident Fund,29.832867165691248
+Punjab,Overall,4th,Net Capital Transfers Received & Other Sources,-1729.078689880138
+Punjab,Urban,4th,Income Per Household (Rupees),82249.28208734788
+Punjab,Urban,4th,Household Expenditure (Rupees),78776.5885971279
+Punjab,Urban,4th,Household Saving (Rupees),3472.693490219972
+Punjab,Urban,4th,Average other receipts by source,1916.8322233056708
+Punjab,Urban,4th,Net Sale of Property,403.26737116768504
+Punjab,Urban,4th,Net Sale of Other Assets,-932.6963538385223
+Punjab,Urban,4th,Net Borrowing,2414.8432440017455
+Punjab,Urban,4th,Gratuity And Provident Fund,31.41796197476042
+Punjab,Urban,4th,Net Capital Transfers Received & Other Sources,0.0
+Punjab,Rural,4th,Income Per Household (Rupees),81892.85990710503
+Punjab,Rural,4th,Household Expenditure (Rupees),75832.3850700699
+Punjab,Rural,4th,Household Saving (Rupees),6060.47483703513
+Punjab,Rural,4th,Average other receipts by source,609.7603375872479
+Punjab,Rural,4th,Net Sale of Property,1893.9360577152408
+Punjab,Rural,4th,Net Sale of Other Assets,-143.27053084806172
+Punjab,Rural,4th,Net Borrowing,1994.2836696862637
+Punjab,Rural,4th,Gratuity And Provident Fund,28.51770365847673
+Punjab,Rural,4th,Net Capital Transfers Received & Other Sources,-3163.7065626246626
+Sindh,Overall,4th,Income Per Household (Rupees),69748.0076537517
+Sindh,Overall,4th,Household Expenditure (Rupees),73878.8477866366
+Sindh,Overall,4th,Household Saving (Rupees),-4130.8401328848995
+Sindh,Overall,4th,Average other receipts by source,-951.5058901137709
+Sindh,Overall,4th,Net Sale of Property,135.2728006049838
+Sindh,Overall,4th,Net Sale of Other Assets,-1081.659269524986
+Sindh,Overall,4th,Net Borrowing,-72.77561924946905
+Sindh,Overall,4th,Gratuity And Provident Fund,44.99601602184096
+Sindh,Overall,4th,Net Capital Transfers Received & Other Sources,22.660182033859027
+Sindh,Urban,4th,Income Per Household (Rupees),73703.2840206368
+Sindh,Urban,4th,Household Expenditure (Rupees),76158.1184319374
+Sindh,Urban,4th,Household Saving (Rupees),-2454.8344113006024
+Sindh,Urban,4th,Average other receipts by source,-537.3201019041996
+Sindh,Urban,4th,Net Sale of Property,0.0
+Sindh,Urban,4th,Net Sale of Other Assets,-471.7873247329084
+Sindh,Urban,4th,Net Borrowing,-65.53277717129117
+Sindh,Urban,4th,Gratuity And Provident Fund,0.0
+Sindh,Urban,4th,Net Capital Transfers Received & Other Sources,0.0
+Sindh,Rural,4th,Income Per Household (Rupees),61914.07577143572
+Sindh,Rural,4th,Household Expenditure (Rupees),69364.46008767677
+Sindh,Rural,4th,Household Saving (Rupees),-7450.3843162410485
+Sindh,Rural,4th,Average other receipts by source,-1771.853939272158
+Sindh,Rural,4th,Net Sale of Property,403.1979231935492
+Sindh,Rural,4th,Net Sale of Other Assets,-2289.588837338807
+Sindh,Rural,4th,Net Borrowing,-87.12099646503997
+Sindh,Rural,4th,Gratuity And Provident Fund,134.11639391549295
+Sindh,Rural,4th,Net Capital Transfers Received & Other Sources,67.54157742264651
+Khyber Pakhtunkhwa,Overall,4th,Income Per Household (Rupees),85037.20960053916
+Khyber Pakhtunkhwa,Overall,4th,Household Expenditure (Rupees),81710.2335691414
+Khyber Pakhtunkhwa,Overall,4th,Household Saving (Rupees),3326.9760313977604
+Khyber Pakhtunkhwa,Overall,4th,Average other receipts by source,6384.422258074254
+Khyber Pakhtunkhwa,Overall,4th,Net Sale of Property,2801.8244550937266
+Khyber Pakhtunkhwa,Overall,4th,Net Sale of Other Assets,-4253.346481149287
+Khyber Pakhtunkhwa,Overall,4th,Net Borrowing,7651.535847738784
+Khyber Pakhtunkhwa,Overall,4th,Gratuity And Provident Fund,47.64931333537745
+Khyber Pakhtunkhwa,Overall,4th,Net Capital Transfers Received & Other Sources,136.75912305565276
+Khyber Pakhtunkhwa,Urban,4th,Income Per Household (Rupees),102261.09043388908
+Khyber Pakhtunkhwa,Urban,4th,Household Expenditure (Rupees),89689.80545919327
+Khyber Pakhtunkhwa,Urban,4th,Household Saving (Rupees),12571.284974695809
+Khyber Pakhtunkhwa,Urban,4th,Average other receipts by source,2691.4061222028668
+Khyber Pakhtunkhwa,Urban,4th,Net Sale of Property,0.0
+Khyber Pakhtunkhwa,Urban,4th,Net Sale of Other Assets,-2545.7631452751293
+Khyber Pakhtunkhwa,Urban,4th,Net Borrowing,5029.142281146452
+Khyber Pakhtunkhwa,Urban,4th,Gratuity And Provident Fund,208.0269863315441
+Khyber Pakhtunkhwa,Urban,4th,Net Capital Transfers Received & Other Sources,0.0
+Khyber Pakhtunkhwa,Rural,4th,Income Per Household (Rupees),81629.66641593204
+Khyber Pakhtunkhwa,Rural,4th,Household Expenditure (Rupees),80131.56868675393
+Khyber Pakhtunkhwa,Rural,4th,Household Saving (Rupees),1498.0977291781019
+Khyber Pakhtunkhwa,Rural,4th,Average other receipts by source,7115.0422667811135
+Khyber Pakhtunkhwa,Rural,4th,Net Sale of Property,3356.132622851769
+Khyber Pakhtunkhwa,Rural,4th,Net Sale of Other Assets,-4591.171853642448
+Khyber Pakhtunkhwa,Rural,4th,Net Borrowing,8170.345714786471
+Khyber Pakhtunkhwa,Rural,4th,Gratuity And Provident Fund,15.92046825866621
+Khyber Pakhtunkhwa,Rural,4th,Net Capital Transfers Received & Other Sources,163.81531452666326
+Balochistan,Overall,4th,Income Per Household (Rupees),73382.1221947787
+Balochistan,Overall,4th,Household Expenditure (Rupees),80556.53002770957
+Balochistan,Overall,4th,Household Saving (Rupees),-7174.407832930869
+Balochistan,Overall,4th,Average other receipts by source,-844.4648754703177
+Balochistan,Overall,4th,Net Sale of Property,434.4936523957795
+Balochistan,Overall,4th,Net Sale of Other Assets,-3728.555092002494
+Balochistan,Overall,4th,Net Borrowing,2723.4612780783204
+Balochistan,Overall,4th,Gratuity And Provident Fund,0.6574439472633775
+Balochistan,Overall,4th,Net Capital Transfers Received & Other Sources,-274.5221578891856
+Balochistan,Urban,4th,Income Per Household (Rupees),85874.2264830742
+Balochistan,Urban,4th,Household Expenditure (Rupees),89229.0045226395
+Balochistan,Urban,4th,Household Saving (Rupees),-3354.7780395652953
+Balochistan,Urban,4th,Average other receipts by source,-2127.044416989272
+Balochistan,Urban,4th,Net Sale of Property,245.19545863474048
+Balochistan,Urban,4th,Net Sale of Other Assets,-4666.300535715003
+Balochistan,Urban,4th,Net Borrowing,3109.421487491157
+Balochistan,Urban,4th,Gratuity And Provident Fund,1.9573680489687995
+Balochistan,Urban,4th,Net Capital Transfers Received & Other Sources,-817.3181954491351
+Balochistan,Rural,4th,Income Per Household (Rupees),67064.16998345543
+Balochistan,Rural,4th,Household Expenditure (Rupees),76170.3771307774
+Balochistan,Rural,4th,Household Saving (Rupees),-9106.20714732197
+Balochistan,Rural,4th,Average other receipts by source,-195.7930373612927
+Balochistan,Rural,4th,Net Sale of Property,530.2322817148404
+Balochistan,Rural,4th,Net Sale of Other Assets,-3254.2850440560424
+Balochistan,Rural,4th,Net Borrowing,2528.259724979907
+Balochistan,Rural,4th,Gratuity And Provident Fund,0.0
+Balochistan,Rural,4th,Net Capital Transfers Received & Other Sources,0.0
+Pakistan,Overall,5th,Income Per Household (Rupees),139317.3913666719
+Pakistan,Overall,5th,Household Expenditure (Rupees),134684.24717383765
+Pakistan,Overall,5th,Household Saving (Rupees),4633.144192834239
+Pakistan,Overall,5th,Average other receipts by source,-2570.7353509617965
+Pakistan,Overall,5th,Net Sale of Property,1144.7485188086816
+Pakistan,Overall,5th,Net Sale of Other Assets,-6817.310342368857
+Pakistan,Overall,5th,Net Borrowing,3332.172675891912
+Pakistan,Overall,5th,Gratuity And Provident Fund,83.26249677392117
+Pakistan,Overall,5th,Net Capital Transfers Received & Other Sources,-313.60870006747285
+Pakistan,Urban,5th,Income Per Household (Rupees),146680.86690168316
+Pakistan,Urban,5th,Household Expenditure (Rupees),146340.07158240717
+Pakistan,Urban,5th,Household Saving (Rupees),340.79531927598873
+Pakistan,Urban,5th,Average other receipts by source,-2967.807241050908
+Pakistan,Urban,5th,Net Sale of Property,-651.7154033866183
+Pakistan,Urban,5th,Net Sale of Other Assets,-5279.722541609728
+Pakistan,Urban,5th,Net Borrowing,2874.6576483481676
+Pakistan,Urban,5th,Gratuity And Provident Fund,93.90365255139817
+Pakistan,Urban,5th,Net Capital Transfers Received & Other Sources,-4.930596954137788
+Pakistan,Rural,5th,Income Per Household (Rupees),128401.26930347994
+Pakistan,Rural,5th,Household Expenditure (Rupees),117404.85222151598
+Pakistan,Rural,5th,Household Saving (Rupees),10996.41708196397
+Pakistan,Rural,5th,Average other receipts by source,-1982.0886990549643
+Pakistan,Rural,5th,Net Sale of Property,3807.950068622409
+Pakistan,Rural,5th,Net Sale of Other Assets,-9096.736142890635
+Pakistan,Rural,5th,Net Borrowing,4010.4243876934356
+Pakistan,Rural,5th,Gratuity And Provident Fund,67.48731631623438
+Pakistan,Rural,5th,Net Capital Transfers Received & Other Sources,-771.2143287964119
+Punjab,Overall,5th,Income Per Household (Rupees),134544.30032765665
+Punjab,Overall,5th,Household Expenditure (Rupees),132090.8195934968
+Punjab,Overall,5th,Household Saving (Rupees),2453.48073415985
+Punjab,Overall,5th,Average other receipts by source,-411.6634948568162
+Punjab,Overall,5th,Net Sale of Property,1776.4057597401538
+Punjab,Overall,5th,Net Sale of Other Assets,-5179.336723265827
+Punjab,Overall,5th,Net Borrowing,3416.4066443574825
+Punjab,Overall,5th,Gratuity And Provident Fund,77.83578850042625
+Punjab,Overall,5th,Net Capital Transfers Received & Other Sources,-502.97496418904404
+Punjab,Urban,5th,Income Per Household (Rupees),140187.71099539235
+Punjab,Urban,5th,Household Expenditure (Rupees),141724.83700480327
+Punjab,Urban,5th,Household Saving (Rupees),-1537.1260094109166
+Punjab,Urban,5th,Average other receipts by source,-910.8051514865182
+Punjab,Urban,5th,Net Sale of Property,-1120.109873174242
+Punjab,Urban,5th,Net Sale of Other Assets,-3568.7076911837776
+Punjab,Urban,5th,Net Borrowing,3716.644491464321
+Punjab,Urban,5th,Gratuity And Provident Fund,69.84218839591809
+Punjab,Urban,5th,Net Capital Transfers Received & Other Sources,-8.474266988739984
+Punjab,Rural,5th,Income Per Household (Rupees),127441.1721186169
+Punjab,Rural,5th,Household Expenditure (Rupees),119964.87929432973
+Punjab,Rural,5th,Household Saving (Rupees),7476.292824287171
+Punjab,Rural,5th,Average other receipts by source,216.58551806452053
+Punjab,Rural,5th,Net Sale of Property,5422.13050164378
+Punjab,Rural,5th,Net Sale of Other Assets,-7206.569045289195
+Punjab,Rural,5th,Net Borrowing,3038.509651427469
+Punjab,Rural,5th,Gratuity And Provident Fund,87.8970032049952
+Punjab,Rural,5th,Net Capital Transfers Received & Other Sources,-1125.3825929225402
+Sindh,Overall,5th,Income Per Household (Rupees),131088.62142944505
+Sindh,Overall,5th,Household Expenditure (Rupees),145531.6907104684
+Sindh,Overall,5th,Household Saving (Rupees),-14443.069281023345
+Sindh,Overall,5th,Average other receipts by source,-5232.837408995131
+Sindh,Overall,5th,Net Sale of Property,152.02796148999752
+Sindh,Overall,5th,Net Sale of Other Assets,-5994.428561410229
+Sindh,Overall,5th,Net Borrowing,550.8351062699877
+Sindh,Overall,5th,Gratuity And Provident Fund,58.728084655119595
+Sindh,Overall,5th,Net Capital Transfers Received & Other Sources,0.0
+Sindh,Urban,5th,Income Per Household (Rupees),138715.7867599169
+Sindh,Urban,5th,Household Expenditure (Rupees),153734.69746966695
+Sindh,Urban,5th,Household Saving (Rupees),-15018.910709750053
+Sindh,Urban,5th,Average other receipts by source,-4718.343471046358
+Sindh,Urban,5th,Net Sale of Property,0.0
+Sindh,Urban,5th,Net Sale of Other Assets,-5575.650776074431
+Sindh,Urban,5th,Net Borrowing,795.3420257119988
+Sindh,Urban,5th,Gratuity And Provident Fund,61.96527931607386
+Sindh,Urban,5th,Net Capital Transfers Received & Other Sources,0.0
+Sindh,Rural,5th,Income Per Household (Rupees),88409.24044614792
+Sindh,Rural,5th,Household Expenditure (Rupees),99630.06992277136
+Sindh,Rural,5th,Household Saving (Rupees),-11220.829476623447
+Sindh,Rural,5th,Average other receipts by source,-8111.794641451216
+Sindh,Rural,5th,Net Sale of Property,1002.7318609611017
+Sindh,Rural,5th,Net Sale of Other Assets,-8337.786266830677
+Sindh,Rural,5th,Net Borrowing,-817.3539280260724
+Sindh,Rural,5th,Gratuity And Provident Fund,40.6136924444275
+Sindh,Rural,5th,Net Capital Transfers Received & Other Sources,0.0
+Khyber Pakhtunkhwa,Overall,5th,Income Per Household (Rupees),145938.23666512096
+Khyber Pakhtunkhwa,Overall,5th,Household Expenditure (Rupees),126883.02921394662
+Khyber Pakhtunkhwa,Overall,5th,Household Saving (Rupees),19055.20745117434
+Khyber Pakhtunkhwa,Overall,5th,Average other receipts by source,-5001.252677527283
+Khyber Pakhtunkhwa,Overall,5th,Net Sale of Property,0.0
+Khyber Pakhtunkhwa,Overall,5th,Net Sale of Other Assets,-14158.708732116096
+Khyber Pakhtunkhwa,Overall,5th,Net Borrowing,9110.319631773924
+Khyber Pakhtunkhwa,Overall,5th,Gratuity And Provident Fund,47.13642281489748
+Khyber Pakhtunkhwa,Overall,5th,Net Capital Transfers Received & Other Sources,0.0
+Khyber Pakhtunkhwa,Urban,5th,Income Per Household (Rupees),179238.60772269193
+Khyber Pakhtunkhwa,Urban,5th,Household Expenditure (Rupees),150004.8264629685
+Khyber Pakhtunkhwa,Urban,5th,Household Saving (Rupees),29233.781259723415
+Khyber Pakhtunkhwa,Urban,5th,Average other receipts by source,-7409.0812475381745
+Khyber Pakhtunkhwa,Urban,5th,Net Sale of Property,0.0
+Khyber Pakhtunkhwa,Urban,5th,Net Sale of Other Assets,-13563.604952762127
+Khyber Pakhtunkhwa,Urban,5th,Net Borrowing,6033.883904387689
+Khyber Pakhtunkhwa,Urban,5th,Gratuity And Provident Fund,120.63980083627801
+Khyber Pakhtunkhwa,Urban,5th,Net Capital Transfers Received & Other Sources,0.0
+Khyber Pakhtunkhwa,Rural,5th,Income Per Household (Rupees),133162.72296300766
+Khyber Pakhtunkhwa,Rural,5th,Household Expenditure (Rupees),118012.47227445604
+Khyber Pakhtunkhwa,Rural,5th,Household Saving (Rupees),15150.25068855162
+Khyber Pakhtunkhwa,Rural,5th,Average other receipts by source,-4077.501802940013
+Khyber Pakhtunkhwa,Rural,5th,Net Sale of Property,0.0
+Khyber Pakhtunkhwa,Rural,5th,Net Sale of Other Assets,-14387.0171937296
+Khyber Pakhtunkhwa,Rural,5th,Net Borrowing,10290.578155648604
+Khyber Pakhtunkhwa,Rural,5th,Gratuity And Provident Fund,18.937235140976227
+Khyber Pakhtunkhwa,Rural,5th,Net Capital Transfers Received & Other Sources,0.0
+Balochistan,Overall,5th,Income Per Household (Rupees),135534.5697977063
+Balochistan,Overall,5th,Household Expenditure (Rupees),126695.09638125722
+Balochistan,Overall,5th,Household Saving (Rupees),8839.47341644908
+Balochistan,Overall,5th,Average other receipts by source,-13542.742879263025
+Balochistan,Overall,5th,Net Sale of Property,-0.835585473129377
+Balochistan,Overall,5th,Net Sale of Other Assets,-15856.403214486123
+Balochistan,Overall,5th,Net Borrowing,1771.625103951224
+Balochistan,Overall,5th,Gratuity And Provident Fund,542.8708167450088
+Balochistan,Overall,5th,Net Capital Transfers Received & Other Sources,0.0
+Balochistan,Urban,5th,Income Per Household (Rupees),168079.80908359968
+Balochistan,Urban,5th,Household Expenditure (Rupees),143741.43688216482
+Balochistan,Urban,5th,Household Saving (Rupees),24338.37220143486
+Balochistan,Urban,5th,Average other receipts by source,-17934.851401636985
+Balochistan,Urban,5th,Net Sale of Property,0.0
+Balochistan,Urban,5th,Net Sale of Other Assets,-20182.09229493836
+Balochistan,Urban,5th,Net Borrowing,1108.6292890463133
+Balochistan,Urban,5th,Gratuity And Provident Fund,1138.6116042550627
+Balochistan,Urban,5th,Net Capital Transfers Received & Other Sources,0.0
+Balochistan,Rural,5th,Income Per Household (Rupees),105877.60992067872
+Balochistan,Rural,5th,Household Expenditure (Rupees),111161.56068208415
+Balochistan,Rural,5th,Household Saving (Rupees),-5283.950761405431
+Balochistan,Rural,5th,Average other receipts by source,-9540.419065344864
+Balochistan,Rural,5th,Net Sale of Property,-1.5970155745564327
+Balochistan,Rural,5th,Net Sale of Other Assets,-11914.604342690036
+Balochistan,Rural,5th,Net Borrowing,2375.7822929197305
+Balochistan,Rural,5th,Gratuity And Provident Fund,0.0
+Balochistan,Rural,5th,Net Capital Transfers Received & Other Sources,0.0
